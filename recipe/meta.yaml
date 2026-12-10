@@ -1,4 +1,4 @@
-{% set version = "2.0.11" %}
+{% set version = "2.0.12" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/greybox_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/greybox/greybox_{{ version }}.tar.gz
-  sha256: 9b2c128e3413416caa64ae6367d98b5a8553073047de7c8dc8966ef49b4b4116
+  sha256: 5a34e3ee270edbdc8dc4d2ce0fd8346ae76952263fe5f29c773461d08416965d
 
 build:
   number: 0
