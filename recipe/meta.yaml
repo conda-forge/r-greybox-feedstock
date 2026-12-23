@@ -3,7 +3,7 @@
 
 package:
   name: r-greybox
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5a34e3ee270edbdc8dc4d2ce0fd8346ae76952263fe5f29c773461d08416965d
 
 build:
-  number: 0
+  number: 1
   missing_dso_whitelist:
     - $RPATH/R.dll                       # [win]
     - Library/bin/libgcc_s_seh-1.dll     # [win]
